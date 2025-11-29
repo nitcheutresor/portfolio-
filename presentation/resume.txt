@@ -1,0 +1,21 @@
+Tresor Nitcheu
+Computer Science Student • Web & Systems Developer
+Location: Cameroon
+Email: tresor.nitcheu@example.com
+
+PROFILE
+I'm Tresor, a Computer Science student and developer. I build web projects, backend APIs, and database systems. I enjoy tutoring and creating practical tools like the SEAS Discipline Management system. Preparing for Data Structures (CST202) and studying Calculus 2.
+
+SKILLS
+HTML, CSS, JavaScript, Python, Flask, SQL (MySQL/SQLite), Data Structures, Computer Security, Responsive Design, Git
+
+PROJECTS
+- SEAS — Discipline Management System: Full DB + Flask + frontend.
+- Restaurant Website: Responsive pre-order platform.
+- Portfolio Demo: Single-page responsive portfolio.
+
+EDUCATION
+- Currently studying Computer Science; preparing for Data Structures (CST202), Calculus 2.
+
+EXPERIENCE
+- Personal and school projects in web dev, databases, and systems.

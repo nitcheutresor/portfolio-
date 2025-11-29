@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tresor Nitcheu — Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="card avatar">
+        <!-- Use your uploaded image path -->
+        <img src="mine1.jpg" alt="Tresor Nitcheu" id="profileImg">
+      </div>
+      <div class="card headline">
+        <h1>Tresor Nitcheu</h1>
+        <p>Computer Science Student • Web & Systems Developer — Cameroon</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn ghost" href="resume.pdf" download>Download Resume</a>
+        </div>
+        <p class="lead">I build practical web apps, REST APIs and database-driven systems. Recent work: SEAS Discipline Management (DB + Flask + frontend).</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <main>
+        <section class="section">
+          <h3>About</h3>
+          <p>I'm Tresor, a Computer Science student and developer. I build web projects, backend APIs, and database systems. I enjoy tutoring and creating practical tools like the SEAS Discipline Management system. Preparing for Data Structures (CST202) and studying Calculus 2.</p>
+        </section>
+
+        <section class="section" id="projects">
+          <h3>Projects</h3>
+          <div class="project"><strong>SEAS — Discipline Management System</strong>
+            <p class="muted">Full DB + Flask demo + frontend + ERD + presentation. <a href="SEAS_discipline_project.zip" download>Download</a></p>
+          </div>
+          <div class="project"><strong>Restaurant Website (Responsive)</strong>
+            <p class="muted">Responsive site with pre-order login and personal-photo section.</p>
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <h3>Contact</h3>
+          <form onsubmit="handleContact(event)">
+            <input id="cname" placeholder="Your name" required>
+            <input id="cemail" placeholder="Your email" required>
+            <textarea id="cmessage" rows="4" placeholder="Message..." required></textarea>
+            <button class="btn" type="submit">Send message</button>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <div class="section">
+          <h4>Skills</h4>
+          <div class="skills">
+            <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span>
+            <span class="skill">Python</span><span class="skill">Flask</span><span class="skill">SQL</span>
+            <span class="skill">Security</span><span class="skill">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="section" style="margin-top:14px">
+          <h4>Experience & Education</h4>
+          <p class="muted">Student — Preparing for Data Structures (CST202) and studying Calculus 2. Projects in web development and computer security.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p class="muted">© Tresor Nitcheu • Built with care</p>
+    </footer>
+  </div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
